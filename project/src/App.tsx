@@ -1,7 +1,10 @@
+import MainWrapper from "./components/MainWrapper/MainWrapper"
 
 const App = () => {
   return (
-    <div>App</div>
+    <div className="overflow-x-hidden">
+      <MainWrapper />
+    </div>
   )
 }
 
