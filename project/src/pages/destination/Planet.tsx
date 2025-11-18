@@ -53,7 +53,7 @@ const Planet = () => {
           </div>
           <div>
             <p className="uppercase text-[96px] tracking-0 leading-[110px] font-[Bellefair] text-[rgba(255,255,255,1)] max-lg:text-[80px] max-lg:leading-[91.7px] max-sm:leading-[64.2px] max-sm:text-[56px]">{pageContent[page].name}</p>
-            <p className="font-[Barlow] text-[18px] leading-[180p%] text-[rgba(208,214,249,1)] mt-4 max-lg:text-[16px] max-sm:text-[15px]">{pageContent[page].description}</p>
+            <p className="font-[Barlow] text-[18px] leading-[180%] text-[rgba(208,214,249,1)] tracking-0 mt-4 max-lg:text-[16px] max-sm:text-[15px]">{pageContent[page].description}</p>
           </div>
           <div className="w-full h-px bg-[rgba(255,255,255,0.4)]"></div>
           <div className="flex gap-6 max-sm:flex-col">

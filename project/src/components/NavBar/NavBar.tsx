@@ -1,10 +1,14 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom"
 
 const NavBar = () => {
     const { pathname } = useLocation();
 
     const [mobile, setMobile] = useState(false);
+
+    useEffect(() => {
+        if(mobile) setMobile(false);
+    }, [pathname])
 
     return (
         <div className="flex items-center pt-10 max-[1302px]:justify-between max-[1302px]:pt-0 max-md:py-6">
