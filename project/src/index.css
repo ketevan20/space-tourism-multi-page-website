@@ -22,4 +22,9 @@
   transform: translateX(0); /* Moves the element to its original position */
 }
 
+.fade-bottom {
+   mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+}
+
 @import "tailwindcss";
